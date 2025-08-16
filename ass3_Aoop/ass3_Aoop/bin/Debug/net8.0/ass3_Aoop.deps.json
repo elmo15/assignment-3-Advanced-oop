@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ass3_Aoop/1.0.0": {
+        "runtime": {
+          "ass3_Aoop.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ass3_Aoop/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

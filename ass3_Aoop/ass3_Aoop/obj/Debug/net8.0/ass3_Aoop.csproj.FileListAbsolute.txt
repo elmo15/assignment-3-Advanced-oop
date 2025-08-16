@@ -1,0 +1,14 @@
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\obj\Debug\net8.0\ass3_Aoop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\obj\Debug\net8.0\ass3_Aoop.AssemblyInfoInputs.cache
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\obj\Debug\net8.0\ass3_Aoop.AssemblyInfo.cs
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\obj\Debug\net8.0\ass3_Aoop.csproj.CoreCompileInputs.cache
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\bin\Debug\net8.0\ass3_Aoop.exe
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\bin\Debug\net8.0\ass3_Aoop.deps.json
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\bin\Debug\net8.0\ass3_Aoop.runtimeconfig.json
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\bin\Debug\net8.0\ass3_Aoop.dll
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\bin\Debug\net8.0\ass3_Aoop.pdb
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\obj\Debug\net8.0\ass3_Aoop.dll
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\obj\Debug\net8.0\refint\ass3_Aoop.dll
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\obj\Debug\net8.0\ass3_Aoop.pdb
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\obj\Debug\net8.0\ass3_Aoop.genruntimeconfig.cache
+C:\Users\moham\source\repos\ass3_Aoop\ass3_Aoop\obj\Debug\net8.0\ref\ass3_Aoop.dll
